@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Data\\MissAndMatch\\BFI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\data\\missandmatch\\bfi\\assets\\scripts\\rendering\\keylockmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\rendering\\keylockmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\levelgeneration\\objectspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelgeneration\\objectspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\levelgeneration\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelgeneration\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\levelgeneration\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelgeneration\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\levelgeneration\\tilesgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelgeneration\\tilesgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\rendering\\keylockspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rendering\\keylockspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\rendering\\gridlines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB6CB386-7542-CFB3-09D2-FDA1C9909AC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rendering\\gridlines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\scene\\mainmenumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\scene\\mainmenumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\scene\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\scene\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Data\\MissAndMatch\\BFI\\assets\\scripts\\scene\\gameloopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\scene\\gameloopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KeyLockManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\KeyLockManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rendering\\KeyLockManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\KeyLockManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rendering\\KeyLockManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:58:14.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ObjectSpawner.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\ObjectSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelGeneration\\ObjectSpawner.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\ObjectSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelGeneration\\ObjectSpawner.cs",
+              "ViewState": "AQIAAIsAAAAAAAAAAAAqwLQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:41:43.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelGeneration\\LevelManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelGeneration\\LevelManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:41:03.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelGeneration\\UIManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelGeneration\\UIManager.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAA6wFsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:41:01.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainMenuManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\MainMenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene\\MainMenuManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\MainMenuManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene\\MainMenuManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:38:35.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene\\AudioManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene\\AudioManager.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAqwIIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T07:02:42.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerMovement.cs",
+              "ViewState": "AQIAALYAAAAAAAAAAAAhwL4AAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:11:33.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GameLoopManager.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\GameLoopManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene\\GameLoopManager.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Scene\\GameLoopManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene\\GameLoopManager.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAmwI8AAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:54:46.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KeyLockSpawn.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\KeyLockSpawn.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rendering\\KeyLockSpawn.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\KeyLockSpawn.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rendering\\KeyLockSpawn.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:07:19.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TilesGenerator.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\TilesGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelGeneration\\TilesGenerator.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\LevelGeneration\\TilesGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelGeneration\\TilesGenerator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:12:14.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GridLines.cs",
+              "DocumentMoniker": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\GridLines.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rendering\\GridLines.cs",
+              "ToolTip": "C:\\Data\\MissAndMatch\\BFI\\Assets\\Scripts\\Rendering\\GridLines.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rendering\\GridLines.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAAAG0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:49:35.512Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# File buatan Visual Studio
+*.csproj
+*.sln
+*.userprefs
+*.unityproj
+
+# OS metadata
+.DS_Store
+Thumbs.db
